@@ -1,5 +1,10 @@
 # Song Analysis
 
+![](https://github.com/Guillermo--/SongAnalysis/blob/master/SongAnalysis/public/images/Main_Screenshot.PNG)
+
+
+## It...
+
 * Provides a list of current top 10 songs in the US
 * Displays most used words in such songs, using a wordcloud
 * Calculates most and least lyrically diverse songs (i.e. songs with most amount of unique words vs. songs with many repeating words)
