@@ -1,4 +1,3 @@
-# Song Analysis
 
 ![](https://github.com/Guillermo--/SongAnalysis/blob/master/SongAnalysis/public/images/Main_Screenshot.PNG)
 
